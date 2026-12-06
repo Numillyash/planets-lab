@@ -1,5 +1,11 @@
 # Pull-request project-state and continuation log
 
+## PR #328 — Lab-first и архитектурный аудит (2026-12-06)
+
+- Владелец подтвердил целевую роль Lab как backend/Host и IntelBoard как frontend. Исследование Lab первично; общий движок и крупная очистка отложены до его готовности.
+- Добавлен [реестр R-001–R-017](LAB_FIRST_AUDIT_ROADMAP.md), обновлены AGENTS и самостоятельный handoff. Только документация; код, corpus, production без изменений. CI данного PR не подтвержден на момент записи; проверить exact HEAD.
+
+
 This is the **durable per-PR summary** for new chats and future maintainers.
 Starting with PR **#262**, **every PR** must add/update an entry
 with its actual PR number, update [CONTINUE_HERE.md](CONTINUE_HERE.md)

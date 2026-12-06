@@ -1,5 +1,10 @@
 # Repository instructions for AI agents
 
+## Стратегический приоритет владельца (2026-12-06)
+
+**Lab-first.** Цель — собственный совместимый Host/backend в planets-lab и planets-intel как frontend/аналитический клиент. До готовности Lab самостоятельный backend IntelBoard и временное дублирование правил допустимы. Сначала исследование механик и host order Lab, затем его стабилизация, очистка и интеграция, затем масштабный frontend-refactoring. Не прекращать диагностические эксперименты ради косметической очистки. IntelBoard сейчас — только точечные исправления критической корректности, безопасности и блокеров. Полный реестр R-001–R-017 и критерии этапов: [LAB_FIRST_AUDIT_ROADMAP.md](docs/LAB_FIRST_AUDIT_ROADMAP.md). Приоритет риска не равен очередности разработки. Не менять существующие ограничения доступа, frozen corpus/heldout и требования Host evidence.
+
+
 These rules apply to **every new branch, material change and pull request** in
 `Numillyash/planets-lab`. GitHub `main` is the source of truth. Do not treat
 a previous chat summary as a replacement for current repo state.

@@ -1,4 +1,15 @@
-# planets-lab — полное автономное продолжение, PR #327
+# planets-lab — самостоятельное продолжение после PR #328
+
+## Стратегический приоритет владельца (2026-12-06)
+
+**Lab-first.** Цель — собственный совместимый Host/backend в planets-lab и planets-intel как frontend/аналитический клиент. До готовности Lab самостоятельный backend IntelBoard и временное дублирование правил допустимы. Сначала исследование механик и host order Lab, затем его стабилизация, очистка и интеграция, затем масштабный frontend-refactoring. Не прекращать диагностические эксперименты ради косметической очистки. IntelBoard сейчас — только точечные исправления критической корректности, безопасности и блокеров. Полный реестр R-001–R-017 и критерии этапов: [LAB_FIRST_AUDIT_ROADMAP.md](LAB_FIRST_AUDIT_ROADMAP.md). Приоритет риска не равен очередности разработки. Не менять существующие ограничения доступа, frozen corpus/heldout и требования Host evidence.
+
+### Проверенный baseline и следующие действия
+
+На 2026-12-06 до этого docs-only PR main=2da6fa93553bc7d8eaf1011e805224637afd15fd (push CI #1903 success). PR #328 меняет только документацию, его CI/merge проверять live. Сначала прочитать новый реестр и AGENTS. Продолжить текущий исследовательский roadmap от последнего подтвержденного evidence, не начинать массовый refactor. Ниже сохранен полный предыдущий технический handoff как исторический checkpoint; его SHA, команды и статусы перепроверять. При конфликте очередности действует Lab-first.
+
+## Исторический технический контекст
+
 
 **Source of truth = LIVE GitHub main:** https://github.com/Numillyash/planets-lab. Самостоятельный новый-chat handoff подготовлен 2026-10-27 UTC. Исторический PRE-PR #327 `main=5836580b82529150c92b5f323758d91f47206b0c`. PR #326 реально merged с финальным PR CI #1891 `completed/success` и postmerge push-main CI #1892 `completed/success`. Исторический SHA НЕ будущий HEAD: проверь live. Текущий PR #327 https://github.com/Numillyash/planets-lab/pull/327 ветка `research/vcr-real-missingness-v2-offline-scorecard`, **его собственный CI/merge не предполагать до live проверки**.
 
